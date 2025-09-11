@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Running Shoes",
+      "price": 1200,
+      "description": "Lightweight running shoes for everyday use.",
+      "image": "./src/assets/shoe.jpg",
+      "stock": 25,
+      "rating": 4.5
+    },
+    {
+      "id": 2,
+      "name": "Wrist Watch",
+      "price": 2500,
+      "description": "Stylish analog wrist watch with leather strap.",
+      "image": "./src/assets/watch.jpg",
+      "stock": 10,
+      "rating": 4.2
+    },
+    {
+      "id": 3,
+      "name": "Wireless Headphones",
+      "price": 1800,
+      "description": "Noise-cancelling over-ear wireless headphones.",
+      "image": "./src/assets/headphone.jpg",
+      "stock": 15,
+      "rating": 4.7
+    },
+    {
+      "id": 4,
+      "name": "Backpack",
+      "price": 900,
+      "description": "Durable backpack with multiple compartments.",
+      "image": "./src/assets/backpack.jpg",
+      "stock": 40,
+      "rating": 4.0
+    },
+    {
+      "id": 5,
+      "name": "Sunglasses",
+      "price": 700,
+      "description": "UV-protected polarized sunglasses.",
+      "image": "./src/assets/sunglass.jpg",
+      "stock": 30,
+      "rating": 4.3
+    },
+    {
+      "id": 6,
+      "name": "Cricket Bat",
+      "price": 700,
+      "description": "English Willow Circket Bat.",
+      "image": "./src/assets/bat.jpg",
+      "stock": 30,
+      "rating":4.3
+}
+]
+}
